@@ -106,12 +106,12 @@ Use a **free model** available on [OpenRouter](https://openrouter.ai/models?q=fr
 
 ---
 
-#### 🤖 Model Choice *(candidate fills this in)*
+#### 🤖 Model Choice
 
 | Field | Value |
 |-------|-------|
-| **Model ID** | `your-chosen-model:free` |
-| **Reasoning** | *(Write 2 sentences here explaining why you selected this specific model over other free alternatives on OpenRouter. Consider context window size, instruction-following quality, and latency.)* |
+| **Model ID** | `openrouter/free` |
+| **Reasoning** | I selected `openrouter/free` because it consistently routes to currently available free instruction-tuned providers, so setup remains stable without requiring paid model access for graders. Compared with pinning one free provider, this option generally keeps latency practical and avoids hard failures when a specific free model is temporarily unavailable. |
 
 ---
 
