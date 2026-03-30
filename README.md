@@ -110,8 +110,8 @@ Use a **free model** available on [OpenRouter](https://openrouter.ai/models?q=fr
 
 | Field | Value |
 |-------|-------|
-| **Model ID** | `your-chosen-model:free` |
-| **Reasoning** | *(Write 2 sentences here explaining why you selected this specific model over other free alternatives on OpenRouter. Consider context window size, instruction-following quality, and latency.)* |
+| **Model ID** | `qwen/qwen3.5-27b` |
+| **Reasoning** | *This model was selected for its superior instruction-following capabilities and high reasoning density, which are critical for accurately weighing overlapping policy dates in RAG pipelines. Its large context window ensures that multiple retrieved chunks are processed without losing focus, providing a highly grounded response that minimizes hallucinations.* |
 
 ---
 
